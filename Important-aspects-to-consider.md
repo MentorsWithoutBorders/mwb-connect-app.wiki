@@ -3,6 +3,5 @@ Some good tutorials for understanding the architecture of the app:
 * https://www.raywenderlich.com/6373413-state-management-with-provider#toc-anchor-011
 * https://pusher.com/tutorials/clean-architecture-introduction
 
-The get_it library is used as a service locator (dependency injection):
-https://pub.dev/packages/get_it
+The get_it library is used as a service locator (dependency injection): https://pub.dev/packages/get_it
 Any service or viewmodel file should be declared in **service_locator.dart**.
