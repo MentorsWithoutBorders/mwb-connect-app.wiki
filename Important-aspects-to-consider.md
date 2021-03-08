@@ -5,4 +5,4 @@ Some good tutorials for understanding the architecture of the app:
 
 The get_it library is used as a service locator (dependency injection): https://pub.dev/packages/get_it
 
-Any service or viewmodel file should be declared in **service_locator.dart**. Additionally, the viewmodels also have to be included in the MultiProvider list of **main.dart**.
+Any service or viewmodel file should be registered in **service_locator.dart**. Additionally, the viewmodels also have to be included in the MultiProvider list of **main.dart**.
