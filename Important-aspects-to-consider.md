@@ -1,4 +1,4 @@
-We are using the Flutter beta channel (`flutter channel beta` + `flutter upgrade`) because there are conflicts between some dependencies when using the stable channel. The Flutter team says that the beta channel works fine so we shouldn't have significant issues with that (https://github.com/flutter/flutter/wiki/Flutter-build-release-channels).
+We are using the Flutter **beta** channel (`flutter channel beta` + `flutter upgrade`) because there are conflicts between some dependencies when using the stable channel. The Flutter team says that the beta channel works fine so we shouldn't have significant issues with that (https://github.com/flutter/flutter/wiki/Flutter-build-release-channels).
 
 Some good tutorials for understanding the architecture of the app:
 * https://medium.com/flutter-community/flutter-firebase-realtime-database-crud-operations-using-provider-c242a01f6a10
